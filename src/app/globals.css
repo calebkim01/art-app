@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #F8F5F0;
+  --warm: #F0EBE3;
+  --stone: #9B8B7A;
+  --dark: #2C2416;
+  --accent: #8B6F47;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--dark);
+  font-family: 'Georgia', serif;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+}
+
+html {
+  background-color: #E8E3DB;
+}
+
+@layer components {
+  .btn-primary {
+    @apply w-full py-4 bg-gallery-dark text-gallery-cream text-sm tracking-widest uppercase rounded-none font-sans font-medium transition-opacity active:opacity-70;
+  }
+
+  .btn-secondary {
+    @apply w-full py-4 border border-gallery-dark text-gallery-dark text-sm tracking-widest uppercase rounded-none font-sans font-medium transition-opacity active:opacity-70 bg-transparent;
+  }
+
+  .section-label {
+    @apply text-xs tracking-widest uppercase text-gallery-stone font-sans;
+  }
+
+  .card-artwork {
+    @apply aspect-square overflow-hidden bg-gallery-warm relative;
+  }
+}
